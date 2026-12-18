@@ -2,8 +2,8 @@
   "schema_version": 1,
   "project_id": "spazzbot",
   "display_name": "SpazzBot",
-  "generated_at": "2026-12-18T12:23:44.598Z",
-  "collected_at": "2026-12-18T12:23:44.597Z",
+  "generated_at": "2026-12-18T12:25:43.488Z",
+  "collected_at": "2026-12-18T12:25:43.488Z",
   "observed_at": "2026-12-18T02:40:36.000Z",
   "freshness_deadline_at": "2026-12-19T02:40:36.000Z",
   "collection_status": "complete",
@@ -62,7 +62,7 @@
   },
   "deployment": {
     "runtime_status": "responding",
-    "last_checked_at": "2026-12-18T12:14:34.320Z",
+    "last_checked_at": "2026-12-18T12:24:34.237Z",
     "http_status": 200,
     "reported_deploy_at": "2026-12-14T19:44:31.607Z"
   },

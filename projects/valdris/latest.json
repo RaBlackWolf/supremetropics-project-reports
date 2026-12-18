@@ -2,8 +2,8 @@
   "schema_version": 1,
   "project_id": "valdris",
   "display_name": "Valdris Watch",
-  "generated_at": "2026-12-18T12:23:44.598Z",
-  "collected_at": "2026-12-18T12:23:44.597Z",
+  "generated_at": "2026-12-18T12:25:43.488Z",
+  "collected_at": "2026-12-18T12:25:43.488Z",
   "observed_at": "2026-12-12T02:27:23.000Z",
   "freshness_deadline_at": "2026-12-13T02:27:23.000Z",
   "collection_status": "complete",
@@ -62,7 +62,7 @@
   },
   "deployment": {
     "runtime_status": "responding",
-    "last_checked_at": "2026-12-18T12:14:34.327Z",
+    "last_checked_at": "2026-12-18T12:24:34.255Z",
     "http_status": 200,
     "reported_deploy_at": "2026-12-11T19:38:33.569Z"
   },
