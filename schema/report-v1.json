@@ -1,0 +1,527 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/RaBlackWolf/supremetropics-project-reports/main/schema/report-v1.json",
+  "title": "SupremeTropics public project report v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "project_id",
+    "display_name",
+    "generated_at",
+    "collected_at",
+    "observed_at",
+    "freshness_deadline_at",
+    "collection_status",
+    "freshness_status",
+    "overall_status",
+    "milestone",
+    "verified_progress",
+    "recent_changes",
+    "blockers",
+    "tests",
+    "reviews",
+    "readiness",
+    "deployment",
+    "evidence",
+    "unknowns",
+    "owner_decisions_needed",
+    "next_actions",
+    "recent_history"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "project_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]{0,39}$"
+    },
+    "display_name": {
+      "type": "string"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "collected_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "observed_at": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date-time"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "freshness_deadline_at": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date-time"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "collection_status": {
+      "enum": [
+        "complete",
+        "failed",
+        "unknown"
+      ]
+    },
+    "freshness_status": {
+      "enum": [
+        "fresh",
+        "aging",
+        "stale",
+        "unknown"
+      ]
+    },
+    "overall_status": {
+      "enum": [
+        "reported",
+        "stale",
+        "unknown"
+      ]
+    },
+    "milestone": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "id"
+      ],
+      "properties": {
+        "status": {
+          "const": "unknown"
+        },
+        "id": {
+          "type": "null"
+        }
+      }
+    },
+    "verified_progress": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "completed_items",
+        "total_items"
+      ],
+      "properties": {
+        "status": {
+          "const": "unknown"
+        },
+        "completed_items": {
+          "type": "null"
+        },
+        "total_items": {
+          "type": "null"
+        }
+      }
+    },
+    "recent_changes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "window_days",
+        "completeness",
+        "counts"
+      ],
+      "properties": {
+        "window_days": {
+          "const": 7
+        },
+        "completeness": {
+          "enum": [
+            "complete",
+            "partial",
+            "unknown"
+          ]
+        },
+        "counts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "kind",
+              "count"
+            ],
+            "properties": {
+              "kind": {
+                "enum": [
+                  "commit",
+                  "pull_request",
+                  "deploy",
+                  "release",
+                  "note"
+                ]
+              },
+              "count": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "blockers": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "items"
+      ],
+      "properties": {
+        "status": {
+          "const": "not_public"
+        },
+        "items": {
+          "type": "array",
+          "maxItems": 0
+        }
+      }
+    },
+    "tests": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "suites"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "reported",
+            "stale",
+            "unknown"
+          ]
+        },
+        "suites": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "suite",
+              "result",
+              "passed",
+              "total",
+              "measured_at"
+            ],
+            "properties": {
+              "suite": {
+                "type": "string"
+              },
+              "result": {
+                "enum": [
+                  "pass",
+                  "fail",
+                  "reported",
+                  "unknown"
+                ]
+              },
+              "passed": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "total": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "measured_at": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "reviews": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "items"
+      ],
+      "properties": {
+        "status": {
+          "const": "not_public"
+        },
+        "items": {
+          "type": "array",
+          "maxItems": 0
+        }
+      }
+    },
+    "readiness": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "reason_code"
+      ],
+      "properties": {
+        "status": {
+          "const": "unknown"
+        },
+        "reason_code": {
+          "const": "release_gates_not_public"
+        }
+      }
+    },
+    "deployment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "runtime_status",
+        "last_checked_at",
+        "http_status",
+        "reported_deploy_at"
+      ],
+      "properties": {
+        "runtime_status": {
+          "enum": [
+            "unknown",
+            "responding",
+            "unavailable"
+          ]
+        },
+        "last_checked_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "http_status": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 100,
+              "maximum": 599
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reported_deploy_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "source_kind",
+          "observed_at",
+          "revision",
+          "public_url",
+          "publicly_inspectable"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]*-[0-9]{14}$"
+          },
+          "source_kind": {
+            "enum": [
+              "ci_report",
+              "verified_report",
+              "owner_report",
+              "audit_report",
+              "public_dev_center_report",
+              "cached_public_report"
+            ]
+          },
+          "observed_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "revision": {
+            "type": "null"
+          },
+          "public_url": {
+            "anyOf": [
+              {
+                "const": "https://supremetropics.fun/api/projects"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "publicly_inspectable": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "unknowns": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "milestone_not_reported",
+          "verified_progress_not_available",
+          "private_blockers_not_published",
+          "review_evidence_not_public",
+          "source_revision_not_public",
+          "owner_decision_state_not_public",
+          "release_gates_not_public",
+          "test_measurement_not_available",
+          "runtime_check_not_available",
+          "activity_feed_not_available",
+          "project_report_not_available",
+          "source_timestamp_in_future"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "owner_decisions_needed": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "items"
+      ],
+      "properties": {
+        "status": {
+          "const": "not_public"
+        },
+        "items": {
+          "type": "array",
+          "maxItems": 0
+        }
+      }
+    },
+    "next_actions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "priority",
+          "impact",
+          "prerequisites",
+          "success_criteria"
+        ],
+        "properties": {
+          "id": {
+            "enum": [
+              "refresh_report",
+              "measure_tests",
+              "verify_runtime",
+              "add_public_evidence"
+            ]
+          },
+          "priority": {
+            "enum": [
+              "high",
+              "normal",
+              "low"
+            ]
+          },
+          "impact": {
+            "type": "string"
+          },
+          "prerequisites": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "success_criteria": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "recent_history": {
+      "type": "array",
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "at",
+          "kind",
+          "freshness_status"
+        ],
+        "properties": {
+          "at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "kind": {
+            "enum": [
+              "initial_snapshot",
+              "report_updated",
+              "freshness_changed",
+              "runtime_changed",
+              "collection_failed",
+              "collection_recovered"
+            ]
+          },
+          "freshness_status": {
+            "enum": [
+              "fresh",
+              "aging",
+              "stale",
+              "unknown"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

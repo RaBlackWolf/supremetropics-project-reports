@@ -1,0 +1,5 @@
+# SpazzBot changelog
+
+Bounded to the latest 10 source changes or freshness changes. Routine collection does not claim project progress.
+
+- 2026-12-18 · initial snapshot · fresh

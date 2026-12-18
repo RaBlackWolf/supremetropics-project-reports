@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-18T12:23:44.598Z",
+  "repository_url": "https://github.com/RaBlackWolf/supremetropics-project-reports",
+  "portfolio_markdown": "portfolio/latest.md",
+  "portfolio_json": "portfolio/latest.json",
+  "report_schema": "schema/report-v1.json",
+  "publisher_status": "publish-status.json",
+  "projects": [
+    {
+      "project_id": "supremetropics",
+      "display_name": "SupremeTropics Dev Center",
+      "overall_status": "reported",
+      "freshness_status": "fresh",
+      "observed_at": "2026-12-18T02:47:35.000Z",
+      "latest_markdown": "projects/supremetropics/latest.md",
+      "latest_json": "projects/supremetropics/latest.json",
+      "changelog": "projects/supremetropics/changelog.md"
+    },
+    {
+      "project_id": "pandamonium",
+      "display_name": "PANDAMONIUM",
+      "overall_status": "reported",
+      "freshness_status": "fresh",
+      "observed_at": "2026-12-18T02:43:44.000Z",
+      "latest_markdown": "projects/pandamonium/latest.md",
+      "latest_json": "projects/pandamonium/latest.json",
+      "changelog": "projects/pandamonium/changelog.md"
+    },
+    {
+      "project_id": "spazzbot",
+      "display_name": "SpazzBot",
+      "overall_status": "reported",
+      "freshness_status": "fresh",
+      "observed_at": "2026-12-18T02:40:36.000Z",
+      "latest_markdown": "projects/spazzbot/latest.md",
+      "latest_json": "projects/spazzbot/latest.json",
+      "changelog": "projects/spazzbot/changelog.md"
+    },
+    {
+      "project_id": "valdris",
+      "display_name": "Valdris Watch",
+      "overall_status": "stale",
+      "freshness_status": "stale",
+      "observed_at": "2026-12-12T02:27:23.000Z",
+      "latest_markdown": "projects/valdris/latest.md",
+      "latest_json": "projects/valdris/latest.json",
+      "changelog": "projects/valdris/changelog.md"
+    }
+  ],
+  "allowed_projects": [
+    "supremetropics",
+    "pandamonium",
+    "spazzbot",
+    "valdris"
+  ]
+}

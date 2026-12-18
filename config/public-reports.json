@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "projects": [
+    {
+      "slug": "supremetropics",
+      "display_name": "SupremeTropics Dev Center",
+      "homepage": "https://supremetropics.fun/",
+      "test_metrics": [
+        {
+          "label": "Tests passing",
+          "suite": "checks"
+        }
+      ]
+    },
+    {
+      "slug": "pandamonium",
+      "display_name": "PANDAMONIUM",
+      "homepage": "https://pandamonium.fun/",
+      "test_metrics": [
+        {
+          "label": "Admin tests",
+          "suite": "admin"
+        },
+        {
+          "label": "Website tests",
+          "suite": "website"
+        }
+      ]
+    },
+    {
+      "slug": "spazzbot",
+      "display_name": "SpazzBot",
+      "homepage": "https://spazzbot.fun/",
+      "test_metrics": [
+        {
+          "label": "Tests passing",
+          "suite": "checks"
+        }
+      ]
+    },
+    {
+      "slug": "valdris",
+      "display_name": "Valdris Watch",
+      "homepage": "https://valdris.watch/",
+      "test_metrics": [
+        {
+          "label": "Unit tests passing",
+          "suite": "unit"
+        }
+      ]
+    }
+  ]
+}

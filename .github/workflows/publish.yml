@@ -1,0 +1,48 @@
+name: Refresh public project reports
+on:
+  schedule:
+    - cron: '15 6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: public-project-report-publisher
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.repository == 'RaBlackWolf/supremetropics-project-reports' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Generate and validate the public snapshot
+        id: publish
+        continue-on-error: true
+        run: node tools/publish.cjs
+      - name: Record a safe publisher failure code
+        if: steps.publish.outcome == 'failure'
+        run: node tools/publish.cjs --failure-code publisher_failed
+      - name: Commit the coherent report update
+        if: steps.publish.outcome == 'success'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.json publish-status.json portfolio projects
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Refresh public project reports'
+          git push
+      - name: Commit publisher status after a failed generation
+        if: steps.publish.outcome == 'failure'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add publish-status.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Record public report publisher status'
+          git push
+      - name: Keep the workflow visibly failed when generation failed
+        if: steps.publish.outcome == 'failure'
+        run: exit 1

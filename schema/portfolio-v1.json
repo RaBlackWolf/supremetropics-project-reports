@@ -1,0 +1,139 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/RaBlackWolf/supremetropics-project-reports/main/schema/portfolio-v1.json",
+  "title": "SupremeTropics public portfolio snapshot v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "generated_at",
+    "status_counts",
+    "projects",
+    "priority_actions"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "status_counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "reported",
+        "stale",
+        "unknown"
+      ],
+      "properties": {
+        "reported": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "stale": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unknown": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "projects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "project_id",
+          "display_name",
+          "overall_status",
+          "freshness_status",
+          "observed_at",
+          "latest_markdown",
+          "latest_json",
+          "changelog"
+        ],
+        "properties": {
+          "project_id": {
+            "type": "string"
+          },
+          "display_name": {
+            "type": "string"
+          },
+          "overall_status": {
+            "enum": [
+              "reported",
+              "stale",
+              "unknown"
+            ]
+          },
+          "freshness_status": {
+            "enum": [
+              "fresh",
+              "aging",
+              "stale",
+              "unknown"
+            ]
+          },
+          "observed_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "latest_markdown": {
+            "type": "string"
+          },
+          "latest_json": {
+            "type": "string"
+          },
+          "changelog": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "priority_actions": {
+      "type": "array",
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "project_id",
+          "action_id",
+          "priority"
+        ],
+        "properties": {
+          "project_id": {
+            "type": "string"
+          },
+          "action_id": {
+            "enum": [
+              "refresh_report",
+              "measure_tests",
+              "verify_runtime",
+              "add_public_evidence"
+            ]
+          },
+          "priority": {
+            "enum": [
+              "high",
+              "normal",
+              "low"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

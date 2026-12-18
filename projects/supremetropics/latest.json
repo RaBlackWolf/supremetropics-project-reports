@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "project_id": "supremetropics",
+  "display_name": "SupremeTropics Dev Center",
+  "generated_at": "2026-12-18T12:23:44.598Z",
+  "collected_at": "2026-12-18T12:23:44.597Z",
+  "observed_at": "2026-12-18T02:47:35.000Z",
+  "freshness_deadline_at": "2026-12-19T02:47:35.000Z",
+  "collection_status": "complete",
+  "freshness_status": "fresh",
+  "overall_status": "reported",
+  "milestone": {
+    "status": "unknown",
+    "id": null
+  },
+  "verified_progress": {
+    "status": "unknown",
+    "completed_items": null,
+    "total_items": null
+  },
+  "recent_changes": {
+    "window_days": 7,
+    "completeness": "partial",
+    "counts": [
+      {
+        "kind": "commit",
+        "count": 21
+      },
+      {
+        "kind": "deploy",
+        "count": 10
+      },
+      {
+        "kind": "note",
+        "count": 1
+      }
+    ]
+  },
+  "blockers": {
+    "status": "not_public",
+    "items": []
+  },
+  "tests": {
+    "status": "reported",
+    "suites": [
+      {
+        "suite": "checks",
+        "result": "pass",
+        "passed": 149,
+        "total": 149,
+        "measured_at": "2026-12-18T02:47:35.000Z"
+      }
+    ]
+  },
+  "reviews": {
+    "status": "not_public",
+    "items": []
+  },
+  "readiness": {
+    "status": "unknown",
+    "reason_code": "release_gates_not_public"
+  },
+  "deployment": {
+    "runtime_status": "responding",
+    "last_checked_at": "2026-12-18T12:14:34.417Z",
+    "http_status": 200,
+    "reported_deploy_at": "2026-12-11T20:16:12.000Z"
+  },
+  "evidence": [
+    {
+      "id": "supremetropics-20261218024735",
+      "source_kind": "ci_report",
+      "observed_at": "2026-12-18T02:47:35.000Z",
+      "revision": null,
+      "public_url": "https://supremetropics.fun/api/projects",
+      "publicly_inspectable": true
+    }
+  ],
+  "unknowns": [
+    "milestone_not_reported",
+    "owner_decision_state_not_public",
+    "private_blockers_not_published",
+    "release_gates_not_public",
+    "review_evidence_not_public",
+    "source_revision_not_public",
+    "verified_progress_not_available"
+  ],
+  "owner_decisions_needed": {
+    "status": "not_public",
+    "items": []
+  },
+  "next_actions": [
+    {
+      "id": "add_public_evidence",
+      "priority": "normal",
+      "impact": "Lets readers independently inspect one safe project claim.",
+      "prerequisites": [
+        "owner_approves_public_safe_evidence"
+      ],
+      "success_criteria": "A public URL resolves without authentication and identifies the report evidence."
+    }
+  ],
+  "recent_history": [
+    {
+      "at": "2026-12-18T12:23:44.598Z",
+      "kind": "initial_snapshot",
+      "freshness_status": "fresh"
+    }
+  ]
+}

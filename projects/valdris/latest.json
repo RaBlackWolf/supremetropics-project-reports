@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "project_id": "valdris",
+  "display_name": "Valdris Watch",
+  "generated_at": "2026-12-18T12:23:44.598Z",
+  "collected_at": "2026-12-18T12:23:44.597Z",
+  "observed_at": "2026-12-12T02:27:23.000Z",
+  "freshness_deadline_at": "2026-12-13T02:27:23.000Z",
+  "collection_status": "complete",
+  "freshness_status": "stale",
+  "overall_status": "stale",
+  "milestone": {
+    "status": "unknown",
+    "id": null
+  },
+  "verified_progress": {
+    "status": "unknown",
+    "completed_items": null,
+    "total_items": null
+  },
+  "recent_changes": {
+    "window_days": 7,
+    "completeness": "partial",
+    "counts": [
+      {
+        "kind": "commit",
+        "count": 6
+      },
+      {
+        "kind": "pull_request",
+        "count": 6
+      },
+      {
+        "kind": "deploy",
+        "count": 1
+      }
+    ]
+  },
+  "blockers": {
+    "status": "not_public",
+    "items": []
+  },
+  "tests": {
+    "status": "stale",
+    "suites": [
+      {
+        "suite": "unit",
+        "result": "pass",
+        "passed": 419,
+        "total": 419,
+        "measured_at": "2026-12-12T02:27:23.000Z"
+      }
+    ]
+  },
+  "reviews": {
+    "status": "not_public",
+    "items": []
+  },
+  "readiness": {
+    "status": "unknown",
+    "reason_code": "release_gates_not_public"
+  },
+  "deployment": {
+    "runtime_status": "responding",
+    "last_checked_at": "2026-12-18T12:14:34.327Z",
+    "http_status": 200,
+    "reported_deploy_at": "2026-12-11T19:38:33.569Z"
+  },
+  "evidence": [
+    {
+      "id": "valdris-20261212022723",
+      "source_kind": "ci_report",
+      "observed_at": "2026-12-12T02:27:23.000Z",
+      "revision": null,
+      "public_url": "https://supremetropics.fun/api/projects",
+      "publicly_inspectable": true
+    }
+  ],
+  "unknowns": [
+    "milestone_not_reported",
+    "owner_decision_state_not_public",
+    "private_blockers_not_published",
+    "release_gates_not_public",
+    "review_evidence_not_public",
+    "source_revision_not_public",
+    "verified_progress_not_available"
+  ],
+  "owner_decisions_needed": {
+    "status": "not_public",
+    "items": []
+  },
+  "next_actions": [
+    {
+      "id": "refresh_report",
+      "priority": "high",
+      "impact": "Restores current test and runtime evidence for prioritization.",
+      "prerequisites": [
+        "project_ci_or_reporter"
+      ],
+      "success_criteria": "A newer report with a UTC observed timestamp appears in the public feed."
+    },
+    {
+      "id": "measure_tests",
+      "priority": "high",
+      "impact": "Makes test status traceable to a measured CI run.",
+      "prerequisites": [
+        "project_ci_or_test_artifact"
+      ],
+      "success_criteria": "The public report includes test results and a measured UTC timestamp."
+    },
+    {
+      "id": "add_public_evidence",
+      "priority": "normal",
+      "impact": "Lets readers independently inspect one safe project claim.",
+      "prerequisites": [
+        "owner_approves_public_safe_evidence"
+      ],
+      "success_criteria": "A public URL resolves without authentication and identifies the report evidence."
+    }
+  ],
+  "recent_history": [
+    {
+      "at": "2026-12-18T12:23:44.598Z",
+      "kind": "initial_snapshot",
+      "freshness_status": "stale"
+    }
+  ]
+}
