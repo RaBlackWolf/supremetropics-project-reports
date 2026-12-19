@@ -7,6 +7,7 @@ Status: **reported** · Evidence freshness: **fresh** · Collection: **complete*
 ## Changes since last report
 
 - 2026-12-18: initial snapshot (fresh)
+- 2026-12-19: report updated (fresh)
 
 ## Verified progress
 
@@ -22,17 +23,17 @@ Not published. Blocker records are private and are not evidence of no blockers.
 
 ## Tests and reviews
 
-- checks: pass (101/101), measured 2026-12-18T02:40:36.000Z
+- checks: pass (101/101), measured 2026-12-19T02:40:36.000Z
 
-Review evidence: not publicly inspectable. Last test measurement: 2026-12-18T02:40:36.000Z.
+Review evidence: not publicly inspectable. Last test measurement: 2026-12-19T02:40:36.000Z.
 
 ## Release and runtime state
 
-Runtime: responding, checked 2026-12-18T12:24:34.237Z (HTTP 200). A deployment event is not treated as proof that a particular revision is installed.
+Runtime: responding, checked 2026-12-19T11:54:36.405Z (HTTP 200). A deployment event is not treated as proof that a particular revision is installed.
 
 ## Evidence freshness
 
-Observed: 2026-12-18T02:40:36.000Z · Collected: 2026-12-18T12:25:43.488Z · Generated: 2026-12-18T12:25:43.488Z · Freshness deadline: 2026-12-19T02:40:36.000Z.
+Observed: 2026-12-19T02:40:36.000Z · Collected: 2026-12-19T11:56:51.509Z · Generated: 2026-12-19T11:56:51.509Z · Freshness deadline: 2026-12-20T02:40:36.000Z.
 
 ## Owner decisions needed
 

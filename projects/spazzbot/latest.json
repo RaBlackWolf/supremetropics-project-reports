@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project_id": "spazzbot",
   "display_name": "SpazzBot",
-  "generated_at": "2026-12-18T12:25:43.488Z",
-  "collected_at": "2026-12-18T12:25:43.488Z",
-  "observed_at": "2026-12-18T02:40:36.000Z",
-  "freshness_deadline_at": "2026-12-19T02:40:36.000Z",
+  "generated_at": "2026-12-19T11:56:51.509Z",
+  "collected_at": "2026-12-19T11:56:51.509Z",
+  "observed_at": "2026-12-19T02:40:36.000Z",
+  "freshness_deadline_at": "2026-12-20T02:40:36.000Z",
   "collection_status": "complete",
   "freshness_status": "fresh",
   "overall_status": "reported",
@@ -24,15 +24,15 @@
     "counts": [
       {
         "kind": "commit",
-        "count": 14
+        "count": 4
       },
       {
         "kind": "pull_request",
-        "count": 10
+        "count": 4
       },
       {
         "kind": "deploy",
-        "count": 12
+        "count": 9
       }
     ]
   },
@@ -48,7 +48,7 @@
         "result": "pass",
         "passed": 101,
         "total": 101,
-        "measured_at": "2026-12-18T02:40:36.000Z"
+        "measured_at": "2026-12-19T02:40:36.000Z"
       }
     ]
   },
@@ -62,15 +62,15 @@
   },
   "deployment": {
     "runtime_status": "responding",
-    "last_checked_at": "2026-12-18T12:24:34.237Z",
+    "last_checked_at": "2026-12-19T11:54:36.405Z",
     "http_status": 200,
-    "reported_deploy_at": "2026-12-14T19:44:31.607Z"
+    "reported_deploy_at": "2026-12-19T11:13:32.567Z"
   },
   "evidence": [
     {
-      "id": "spazzbot-20261218024036",
+      "id": "spazzbot-20261219024036",
       "source_kind": "ci_report",
-      "observed_at": "2026-12-18T02:40:36.000Z",
+      "observed_at": "2026-12-19T02:40:36.000Z",
       "revision": null,
       "public_url": "https://supremetropics.fun/api/projects",
       "publicly_inspectable": true
@@ -104,6 +104,11 @@
     {
       "at": "2026-12-18T12:23:44.598Z",
       "kind": "initial_snapshot",
+      "freshness_status": "fresh"
+    },
+    {
+      "at": "2026-12-19T02:40:36.000Z",
+      "kind": "report_updated",
       "freshness_status": "fresh"
     }
   ]
