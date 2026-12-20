@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project_id": "pandamonium",
   "display_name": "PANDAMONIUM",
-  "generated_at": "2026-12-19T11:56:51.509Z",
-  "collected_at": "2026-12-19T11:56:51.509Z",
-  "observed_at": "2026-12-19T02:43:46.000Z",
-  "freshness_deadline_at": "2026-12-20T02:43:46.000Z",
+  "generated_at": "2026-12-20T12:04:56.579Z",
+  "collected_at": "2026-12-20T12:04:56.578Z",
+  "observed_at": "2026-12-20T02:45:49.000Z",
+  "freshness_deadline_at": "2026-12-21T02:45:49.000Z",
   "collection_status": "complete",
   "freshness_status": "fresh",
   "overall_status": "reported",
@@ -35,14 +35,14 @@
         "result": "reported",
         "passed": null,
         "total": null,
-        "measured_at": "2026-12-19T02:43:46.000Z"
+        "measured_at": "2026-12-20T02:45:49.000Z"
       },
       {
         "suite": "website",
         "result": "reported",
         "passed": null,
         "total": null,
-        "measured_at": "2026-12-19T02:43:46.000Z"
+        "measured_at": "2026-12-20T02:45:49.000Z"
       }
     ]
   },
@@ -56,15 +56,15 @@
   },
   "deployment": {
     "runtime_status": "responding",
-    "last_checked_at": "2026-12-19T11:54:36.373Z",
+    "last_checked_at": "2026-12-20T12:04:39.743Z",
     "http_status": 200,
     "reported_deploy_at": "2026-12-11T19:47:51.062Z"
   },
   "evidence": [
     {
-      "id": "pandamonium-20261219024346",
+      "id": "pandamonium-20261220024549",
       "source_kind": "ci_report",
-      "observed_at": "2026-12-19T02:43:46.000Z",
+      "observed_at": "2026-12-20T02:45:49.000Z",
       "revision": null,
       "public_url": "https://supremetropics.fun/api/projects",
       "publicly_inspectable": true
@@ -102,6 +102,11 @@
     },
     {
       "at": "2026-12-19T02:43:46.000Z",
+      "kind": "report_updated",
+      "freshness_status": "fresh"
+    },
+    {
+      "at": "2026-12-20T02:45:49.000Z",
       "kind": "report_updated",
       "freshness_status": "fresh"
     }
