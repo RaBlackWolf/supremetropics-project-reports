@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project_id": "spazzbot",
   "display_name": "SpazzBot",
-  "generated_at": "2026-12-20T12:04:56.579Z",
-  "collected_at": "2026-12-20T12:04:56.578Z",
-  "observed_at": "2026-12-20T02:41:40.000Z",
-  "freshness_deadline_at": "2026-12-21T02:41:40.000Z",
+  "generated_at": "2026-12-21T15:02:12.892Z",
+  "collected_at": "2026-12-21T15:02:12.892Z",
+  "observed_at": "2026-12-21T02:40:58.000Z",
+  "freshness_deadline_at": "2026-12-22T02:40:58.000Z",
   "collection_status": "complete",
   "freshness_status": "fresh",
   "overall_status": "reported",
@@ -24,15 +24,11 @@
     "counts": [
       {
         "kind": "commit",
-        "count": 3
-      },
-      {
-        "kind": "pull_request",
-        "count": 3
+        "count": 2
       },
       {
         "kind": "deploy",
-        "count": 14
+        "count": 9
       }
     ]
   },
@@ -48,7 +44,7 @@
         "result": "pass",
         "passed": 101,
         "total": 101,
-        "measured_at": "2026-12-20T02:41:40.000Z"
+        "measured_at": "2026-12-21T02:40:58.000Z"
       }
     ]
   },
@@ -62,15 +58,15 @@
   },
   "deployment": {
     "runtime_status": "responding",
-    "last_checked_at": "2026-12-20T12:04:40.009Z",
+    "last_checked_at": "2026-12-21T14:54:42.801Z",
     "http_status": 200,
     "reported_deploy_at": "2026-12-20T10:12:10.903Z"
   },
   "evidence": [
     {
-      "id": "spazzbot-20261220024140",
+      "id": "spazzbot-20261221024058",
       "source_kind": "ci_report",
-      "observed_at": "2026-12-20T02:41:40.000Z",
+      "observed_at": "2026-12-21T02:40:58.000Z",
       "revision": null,
       "public_url": "https://supremetropics.fun/api/projects",
       "publicly_inspectable": true
@@ -113,6 +109,11 @@
     },
     {
       "at": "2026-12-20T02:41:40.000Z",
+      "kind": "report_updated",
+      "freshness_status": "fresh"
+    },
+    {
+      "at": "2026-12-21T02:40:58.000Z",
       "kind": "report_updated",
       "freshness_status": "fresh"
     }

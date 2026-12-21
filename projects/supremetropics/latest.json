@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project_id": "supremetropics",
   "display_name": "SupremeTropics Dev Center",
-  "generated_at": "2026-12-20T12:04:56.579Z",
-  "collected_at": "2026-12-20T12:04:56.578Z",
-  "observed_at": "2026-12-20T02:48:02.000Z",
-  "freshness_deadline_at": "2026-12-21T02:48:02.000Z",
+  "generated_at": "2026-12-21T15:02:12.892Z",
+  "collected_at": "2026-12-21T15:02:12.892Z",
+  "observed_at": "2026-12-21T02:47:48.000Z",
+  "freshness_deadline_at": "2026-12-22T02:47:48.000Z",
   "collection_status": "complete",
   "freshness_status": "fresh",
   "overall_status": "reported",
@@ -40,7 +40,7 @@
         "result": "pass",
         "passed": 184,
         "total": 184,
-        "measured_at": "2026-12-20T02:48:02.000Z"
+        "measured_at": "2026-12-21T02:47:48.000Z"
       }
     ]
   },
@@ -54,15 +54,15 @@
   },
   "deployment": {
     "runtime_status": "responding",
-    "last_checked_at": "2026-12-20T12:04:40.100Z",
+    "last_checked_at": "2026-12-21T14:54:42.877Z",
     "http_status": 200,
     "reported_deploy_at": "2026-12-11T20:16:12.000Z"
   },
   "evidence": [
     {
-      "id": "supremetropics-20261220024802",
+      "id": "supremetropics-20261221024748",
       "source_kind": "ci_report",
-      "observed_at": "2026-12-20T02:48:02.000Z",
+      "observed_at": "2026-12-21T02:47:48.000Z",
       "revision": null,
       "public_url": "https://supremetropics.fun/api/projects",
       "publicly_inspectable": true
@@ -105,6 +105,11 @@
     },
     {
       "at": "2026-12-20T02:48:02.000Z",
+      "kind": "report_updated",
+      "freshness_status": "fresh"
+    },
+    {
+      "at": "2026-12-21T02:47:48.000Z",
       "kind": "report_updated",
       "freshness_status": "fresh"
     }
