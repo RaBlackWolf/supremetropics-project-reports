@@ -2,7 +2,7 @@
 
 ## Executive summary
 
-Generated 2026-12-21T15:02:12.892Z UTC. 3 project reports are current, 1 are stale, and 0 are unknown.
+Generated 2026-12-22T13:54:26.172Z UTC. 3 project reports are current, 1 are stale, and 0 are unknown.
 
 ## Changes since last report
 
@@ -30,9 +30,9 @@ Runtime checks and deployment reports are separate fields in the per-project fil
 
 ## Evidence freshness
 
-- [SupremeTropics Dev Center](projects/supremetropics/latest.md) — reported; freshness fresh; observed 2026-12-21T02:47:48.000Z
-- [PANDAMONIUM](projects/pandamonium/latest.md) — reported; freshness fresh; observed 2026-12-21T02:44:05.000Z
-- [SpazzBot](projects/spazzbot/latest.md) — reported; freshness fresh; observed 2026-12-21T02:40:58.000Z
+- [SupremeTropics Dev Center](projects/supremetropics/latest.md) — reported; freshness fresh; observed 2026-12-22T02:47:42.000Z
+- [PANDAMONIUM](projects/pandamonium/latest.md) — reported; freshness fresh; observed 2026-12-22T02:43:45.000Z
+- [SpazzBot](projects/spazzbot/latest.md) — reported; freshness fresh; observed 2026-12-22T02:40:39.000Z
 - [Valdris Watch](projects/valdris/latest.md) — stale; freshness stale; observed 2026-12-12T02:27:23.000Z
 
 ## Owner decisions needed

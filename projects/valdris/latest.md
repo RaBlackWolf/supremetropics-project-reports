@@ -28,11 +28,11 @@ Review evidence: not publicly inspectable. Last test measurement: 2026-12-12T02:
 
 ## Release and runtime state
 
-Runtime: responding, checked 2026-12-21T14:54:42.832Z (HTTP 200). A deployment event is not treated as proof that a particular revision is installed.
+Runtime: responding, checked 2026-12-22T13:44:44.525Z (HTTP 200). A deployment event is not treated as proof that a particular revision is installed.
 
 ## Evidence freshness
 
-Observed: 2026-12-12T02:27:23.000Z · Collected: 2026-12-21T15:02:12.892Z · Generated: 2026-12-21T15:02:12.892Z · Freshness deadline: 2026-12-13T02:27:23.000Z.
+Observed: 2026-12-12T02:27:23.000Z · Collected: 2026-12-22T13:54:26.172Z · Generated: 2026-12-22T13:54:26.172Z · Freshness deadline: 2026-12-13T02:27:23.000Z.
 
 ## Owner decisions needed
 
