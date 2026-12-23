@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-22T13:54:26.172Z",
-  "state": "success",
-  "failure_code": null,
+  "attempted_at": "2026-12-23T13:39:51.770Z",
+  "state": "failed",
+  "failure_code": "publisher_failed",
   "last_success_at": "2026-12-22T13:54:26.172Z"
 }
