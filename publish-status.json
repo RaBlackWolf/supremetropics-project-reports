@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-23T13:39:51.770Z",
+  "attempted_at": "2026-12-24T13:45:22.210Z",
   "state": "failed",
   "failure_code": "publisher_failed",
   "last_success_at": "2026-12-22T13:54:26.172Z"
